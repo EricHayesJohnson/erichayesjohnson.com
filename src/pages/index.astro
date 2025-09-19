@@ -1,0 +1,48 @@
+---
+import '../styles/tokens.css';
+const NAME = "Eric Johnson";
+const TAGLINE = "Crafting performant, accessible interfaces that scale and solve real problems";
+const DESC = "Front-end engineer with 4+ years building applications apps in React and TypeScript. Focused on simple, usable interfaces, now exploring real-time and IoT dashboards.";
+const LINKS = {
+  resume: "/Eric_Johnson_Resume.pdf",
+  email: "mailto:contact@erichayesjohnson.com",
+  linkedin: "https://www.linkedin.com/in/eric-h-johnson",
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{NAME} — Frontend Software Engineer</title>
+    <meta name="description" content={DESC} />
+	<link rel="icon" href="/favicon-square.svg" type="image/svg+xml" />
+	<meta property="og:title" content="Eric Johnson — Front-End Software Engineer" />
+	<meta property="og:description" content="Front-end engineer with 4+ years of experience building applications in React and TypeScript. Focused on simple, usable interfaces, now exploring real-time and IoT dashboards." />
+	<meta property="og:type" content="website" />
+  </head>
+  <body>
+    <main class="container" aria-labelledby="intro">
+      <header>
+        <h1 id="intro">{NAME}</h1>
+        <p class="muted">{TAGLINE}</p>
+		<p class="lead">
+  			I'm a front-end software engineer with 4+ years of experience building applications used by millions of people. 
+			I work primarily with React and TypeScript and have shipped design-system components and test infrastructure to keep products fast, inclusive, and reliable.
+		</p>
+		<p class="lead">
+  			In my spare time, I'm exploring real-time data and IoT dashboards—personal 
+			projects that fuse an interest in complex systems with a drive to build clean, intuitive front-end experiences.
+		</p>
+        <nav class="links" aria-label="Main links" role="navigation">
+          <a class="btn" href={LINKS.resume}>Resume (PDF)</a>
+          <a class="btn" href={LINKS.email}>Email</a>
+          <a class="btn" href={LINKS.linkedin}>LinkedIn</a>
+        </nav>
+      </header>
+      <footer>
+        <small>Built with Astro. © {new Date().getFullYear()} Eric Johnson</small>
+      </footer>
+    </main>
+  </body>
+</html>
